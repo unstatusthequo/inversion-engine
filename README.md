@@ -1,6 +1,6 @@
 # inversion-engine
 
-A Claude skill that runs structured inversion analysis on any plan, strategy, or decision -- mapping every path to failure so the path to success becomes obvious by elimination.
+A Claude skill that runs structured inversion analysis on any plan, strategy, or decision -- mapping every path to failure so the path to success becomes obvious by elimination. Idea first presented by @MillieMarconnni on X. 
 
 ## What This Is
 
